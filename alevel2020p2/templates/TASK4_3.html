@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>People:</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Screen name</th>
+            <th>Identity</th>
+        </tr>
+        {% for line in people %}
+        <tr>
+            <td>{{ line[0] }}</td>
+            <td>{{ line[1] }}</td>
+            <td>{{ line[2] }}</td>
+        </tr>
+    {% endfor %}
+    </table>
+</body>
+</html>
